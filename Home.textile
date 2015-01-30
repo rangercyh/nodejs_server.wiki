@@ -1,0 +1,14 @@
+Welcome to the nodejs_server wiki!
+How to make a game server through nodejs?
+好吧，开始说中文。
+这里是我做的一个真实的游戏项目，这里先总结一下，也许以后对别人有帮助。项目技术框架的选择是后端用nodejs，前端用cocos2dx+lua，因为我C++和lua还算比较熟
+
+从0开始搭建一个可用的，甚至是分布式的游戏服务器，好吧，还是不要这么说，会吓到人的。
+首先，学习js，这没办法越过，既然你要用nodejs，必须要会js吧。
+学习JS
+1、通读：
+https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Guide
+http://www.w3school.com.cn/js/pro_js_syntax.asp
+2、上面的内容通读之后可以看我标注过的    Javascript语言精粹_修订版.pdf ，动手边写边学：http://dabblet.com
+3、通读深入浅出 nodejs
+4、看代码，理解写法和原理
